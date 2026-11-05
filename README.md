@@ -36,16 +36,16 @@
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+ - [2026-11-05 没有我，AI 的产出会有什么不同](https://blog.kazoottt.top/posts/note-5bebbc62/)
+ - [2026-11-05 健身日记](https://blog.kazoottt.top/posts/note-346cc9d4/)
  - [2026-11-01 练舞日记](https://blog.kazoottt.top/posts/historical-b00c08f1-07b/)
+ - [2026-07-15 做出产品之后，然后呢](https://blog.kazoottt.top/posts/what-comes-after-building-a-product/)
  - [2026-06-22 衬线、字重与可变字体](https://blog.kazoottt.top/posts/serif-font-weight-variable-fonts/)
  - [2026-06-13 最近的变化-锻炼身体、调整学习状态](https://blog.kazoottt.top/posts/recent-changes/)
  - [2026-03-05 在碎片与系统输出之间 关于笔记软件与 AI 协同的尝试](https://blog.kazoottt.top/posts/transition-between-fragments-and-system-output/)
  - [2026-02-19 高估行动成本导致状态低迷](https://blog.kazoottt.top/posts/overestimate-action-costs-slack-off/)
  - [2025-12-06 我终于也是有猫的人了！](https://blog.kazoottt.top/posts/finally-have-cats/)
- - [2025-10-20 推荐一些前端相关的vscode插件](https://blog.kazoottt.top/posts/recommend-some-vscode-plugins/)
- - [2025-07-31 一些问题和反思](https://blog.kazoottt.top/posts/reflections-about-work/)
- - [2025-04-29 目前学习知识的方法](https://blog.kazoottt.top/posts/mu-qian-xue-xi-zhi-shi-de-fang-fa/)
- - [2025-04-18 回归追星的初心](https://blog.kazoottt.top/posts/return-to-star-chasing-initial-intention/)<!-- BLOG-POST-LIST:END -->
+ - [2025-10-20 推荐一些前端相关的vscode插件](https://blog.kazoottt.top/posts/recommend-some-vscode-plugins/)<!-- BLOG-POST-LIST:END -->
 
 [查看更多文章](https://blog.kazoottt.top/archive/)
 
