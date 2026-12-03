@@ -29,10 +29,6 @@
 - Blog: [blog.kazoottt.top](https://blog.kazoottt.top)
 - X: [@KazooTTT](https://x.com/KazooTTT)
 
-## Tech stack
-
-<a href="https://wakatime.com"><img src="https://wakatime.com/share/@kazoottt/77eca6cc-b27b-4f9b-b778-26f05098bceb.png" /></a>
-
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
