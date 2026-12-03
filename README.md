@@ -43,5 +43,5 @@
  - [2026-03-05 在碎片与系统输出之间 关于笔记软件与 AI 协同的尝试](https://blog.kazoottt.top/posts/transition-between-fragments-and-system-output/)
  - [2026-02-19 高估行动成本导致状态低迷](https://blog.kazoottt.top/posts/overestimate-action-costs-slack-off/)<!-- BLOG-POST-LIST:END -->
 
-[查看更多文章](https://blog.kazoottt.top/archive/)
+[查看更多文章](https://blog.kazoottt.top/posts/)
 
