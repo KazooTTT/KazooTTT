@@ -50,11 +50,11 @@
 ### 日记
 
 <!-- DIARY-LIST:START -->
- - [2025-01-05 2025-01-06 星期一](https://blog.kazoottt.top/diary/2025-01-06/)
- - [2024-12-22 2024-12-23 星期一 学习 unity day01](https://blog.kazoottt.top/diary/2024-12-23/)
- - [2024-12-18 2024-12-19 星期四](https://blog.kazoottt.top/diary/2024-12-19/)
- - [2024-12-11 2024-12-12 星期四](https://blog.kazoottt.top/diary/2024-12-12/)
- - [2024-12-10 2024-12-11 星期三](https://blog.kazoottt.top/diary/2024-12-11/)<!-- DIARY-LIST:END -->
+ - [2025-01-06 星期一](https://blog.kazoottt.top/diary/2025-01-06/)
+ - [2024-12-23 星期一 学习 unity day01](https://blog.kazoottt.top/diary/2024-12-23/)
+ - [2024-12-19 星期四](https://blog.kazoottt.top/diary/2024-12-19/)
+ - [2024-12-12 星期四](https://blog.kazoottt.top/diary/2024-12-12/)
+ - [2024-12-11 星期三](https://blog.kazoottt.top/diary/2024-12-11/)<!-- DIARY-LIST:END -->
 
 [查看更多日记](https://blog.kazoottt.top/diary/)
 
