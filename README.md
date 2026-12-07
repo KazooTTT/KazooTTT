@@ -31,6 +31,8 @@
 
 ## Recent writing
 
+### 博文
+
 <!-- BLOG-POST-LIST:START -->
  - [2026-11-05 健身日记](https://blog.kazoottt.top/posts/fitness-diary/)
  - [2026-11-05 没有我，AI 的产出会有什么不同](https://blog.kazoottt.top/posts/what-would-ai-output-be-without-me/)
@@ -43,5 +45,12 @@
  - [2026-03-05 在碎片与系统输出之间 关于笔记软件与 AI 协同的尝试](https://blog.kazoottt.top/posts/transition-between-fragments-and-system-output/)
  - [2026-02-19 高估行动成本导致状态低迷](https://blog.kazoottt.top/posts/overestimate-action-costs-slack-off/)<!-- BLOG-POST-LIST:END -->
 
-[查看更多文章](https://blog.kazoottt.top/posts/)
+[查看更多博文](https://blog.kazoottt.top/posts/)
+
+### 日记
+
+<!-- DIARY-LIST:START -->
+<!-- DIARY-LIST:END -->
+
+[查看更多日记](https://blog.kazoottt.top/diary/)
 

@@ -4,17 +4,35 @@ on:
     - cron: "0 * * * *" # Runs every hour, on the hour
   workflow_dispatch: # Run workflow manually (without waiting for the cron to be called), through the GitHub Actions Workflow page directly
 
+permissions:
+  contents: write
+
+# 两个订阅源写同一个 README，串行执行避免互相覆盖/推送冲突。
+concurrency:
+  group: profile-readme-feed
+  cancel-in-progress: false
+
 jobs:
   update-readme-with-blog:
-    name: latest blogs
+    name: latest blogs and diary
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
-      - name: Pull in dev.to posts
+        uses: actions/checkout@v4
+      # 文章：https://blog.kazoottt.top/rss.xml → <!-- BLOG-POST-LIST:* -->
+      - name: Pull in blog posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           template: $newline - [$date $title]($url)
           date_format: "yyyy-mm-dd"
           feed_list: "https://blog.kazoottt.top/rss.xml"
           max_post_count: 10
+      # 日记：https://blog.kazoottt.top/diary/rss.xml → <!-- DIARY-LIST:* -->
+      - name: Pull in diary entries
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: DIARY-LIST
+          template: $newline - [$date $title]($url)
+          date_format: "yyyy-mm-dd"
+          feed_list: "https://blog.kazoottt.top/diary/rss.xml"
+          max_post_count: 5
