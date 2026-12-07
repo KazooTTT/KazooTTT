@@ -28,11 +28,13 @@ jobs:
           feed_list: "https://blog.kazoottt.top/rss.xml"
           max_post_count: 10
       # 日记：https://blog.kazoottt.top/diary/rss.xml → <!-- DIARY-LIST:* -->
+      # 日记标题本身就以日期开头（默认「YYYY-MM-DD 星期X」），所以模板不再拼 $date，
+      # 否则会出现「2025-01-05 2025-01-06 星期一」，且 UTC 时间会差一天。
       - name: Pull in diary entries
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: DIARY-LIST
-          template: $newline - [$date $title]($url)
+          template: $newline - [$title]($url)
           date_format: "yyyy-mm-dd"
           feed_list: "https://blog.kazoottt.top/diary/rss.xml"
           max_post_count: 5
