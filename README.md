@@ -34,16 +34,16 @@
 ### 博文
 
 <!-- BLOG-POST-LIST:START -->
- - [2026-11-05 健身日记](https://blog.kazoottt.top/posts/fitness-diary/)
  - [2026-11-05 没有我，AI 的产出会有什么不同](https://blog.kazoottt.top/posts/what-would-ai-output-be-without-me/)
- - [2026-11-01 练舞日记](https://blog.kazoottt.top/posts/dance-diary/)
  - [2026-08-23 2026年8月第4周（08.17–08.23）](https://blog.kazoottt.top/posts/2026-W34/)
  - [2026-07-15 做出产品之后，然后呢](https://blog.kazoottt.top/posts/what-comes-after-building-a-product/)
  - [2026-06-28 2026年6月第4周（06.22–06.28）](https://blog.kazoottt.top/posts/2026-W26/)
  - [2026-06-22 衬线、字重与可变字体](https://blog.kazoottt.top/posts/serif-font-weight-variable-fonts/)
  - [2026-06-13 最近的变化-锻炼身体、调整学习状态](https://blog.kazoottt.top/posts/recent-changes/)
  - [2026-03-05 在碎片与系统输出之间 关于笔记软件与 AI 协同的尝试](https://blog.kazoottt.top/posts/transition-between-fragments-and-system-output/)
- - [2026-02-19 高估行动成本导致状态低迷](https://blog.kazoottt.top/posts/overestimate-action-costs-slack-off/)<!-- BLOG-POST-LIST:END -->
+ - [2026-02-19 高估行动成本导致状态低迷](https://blog.kazoottt.top/posts/overestimate-action-costs-slack-off/)
+ - [2025-12-30 2025年度总结](https://blog.kazoottt.top/posts/2025-annual-summary/)
+ - [2025-12-14 2025年12月第2周（12.08–12.14）](https://blog.kazoottt.top/posts/2025-W50/)<!-- BLOG-POST-LIST:END -->
 
 [查看更多博文](https://blog.kazoottt.top/posts/)
 
